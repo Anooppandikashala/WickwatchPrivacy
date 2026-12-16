@@ -1,0 +1,6 @@
+# Wickwatch: Survive the Night (https://wickwatch.anooptube.in)
+# Everything here is public: search engines and AI assistants are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://wickwatch.anooptube.in/sitemap.xml

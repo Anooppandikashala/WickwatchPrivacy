@@ -1,0 +1,23 @@
+# Wickwatch: Survive the Night
+
+> Wickwatch is a free roguelike monster survivor shooter for Android (7.0 or later). The player carries the last lantern across 10 chapters to Gloom Castle, beats the Night King and brings back the dawn. Free on Google Play, no in-app purchases, with ads; plays offline.
+
+Key facts:
+
+- Genre: roguelike survivor shooter (action), single player, landscape, twin-stick controls with aim assist or auto-fire, left-handed mode.
+- Modes: Story (10 chapters) and Endless survival.
+- Chapters, in order, with their bosses: Whispering Meadow (Gloom Warden), Bat Hollow (Bat Queen), Sunken Marsh (Bog Hag), Frozen Pass (Ice Golem), Ember Ruins (Flame Knight), Thorn Woods (Thorn Witch), Crystal Caves (Crystal Wyrm), Haunted Graveyard (Grave Lord), Storm Peaks (Storm Titan), Gloom Castle (the Night King).
+- Each chapter has a secret boss that guards a rare relic; chapters 7 to 10 are split into stages with mini-bosses; Gloom Castle ends with the Hall of Echoes, where earlier bosses return.
+- Progression: boss relics unlock powers; coins, embers and precious stones buy upgrades, power levels and gear. Every cleared ambush saves a checkpoint.
+- 26 achievements, in the game and in Google Play Games. Google Play Games sign-in is optional and is used only for cloud save, achievements and a one-time coin bonus.
+- Audience: 13 and older; cartoon fantasy monsters, no blood or gore.
+- Developer contact: the email link in the home page footer.
+
+## Pages
+
+- [Wickwatch home page](https://wickwatch.anooptube.in/): what the game is, how to play, chapters, FAQ
+- [Privacy Policy](https://wickwatch.anooptube.in/privacy-policy.html): data on the device, optional Google Play Games sign-in and cloud save, Google AdMob ads
+
+## Get the game
+
+- [Wickwatch on Google Play](https://play.google.com/store/apps/details?id=com.anoop.myprojects.lantern_keeper): package com.anoop.myprojects.lantern_keeper
